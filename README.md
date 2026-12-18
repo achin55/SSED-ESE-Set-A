@@ -133,7 +133,7 @@ docker pull achin55/bookstore-backend:latest
 ### Local Testing with Docker Compose
 ```powershell
 docker compose up --build -d
-# Frontend: http://localhost:8080 | Backend: http://localhost:3000/health
+# Frontend: http://localhost:8085 | Backend: http://localhost:3005/health
 docker compose down
 ```
 

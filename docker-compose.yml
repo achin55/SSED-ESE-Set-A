@@ -34,7 +34,7 @@ services:
       DB_USER: ${POSTGRES_USER:-bookstore}
       DB_PASSWORD: ${POSTGRES_PASSWORD:-change-me}
     ports:
-      - "3000:3000"
+      - "${BACKEND_HOST_PORT:-3005}:3000"
     depends_on:
       db:
         condition: service_healthy
@@ -51,7 +51,7 @@ services:
     image: achin55/bookstore-frontend:latest
     container_name: bookstore-frontend
     ports:
-      - "8080:80"
+      - "${FRONTEND_HOST_PORT:-8085}:80"
     depends_on:
       backend:
         condition: service_healthy
